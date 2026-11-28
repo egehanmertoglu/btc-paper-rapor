@@ -1,0 +1,843 @@
+11-28 04:43:28 === BACKTEST 15m (789 mum) | al-ve-tut: -60.91$
+11-28 04:43:28   ema20/50 15m             +54.67$  işlem   9  kazanma % 56  maxDD %1.7
+11-28 04:43:28   rsi+sma200 15m           -14.88$  işlem  11  kazanma % 45  maxDD %2.5
+11-28 04:43:28   donch+hacim 15m          -64.56$  işlem  35  kazanma % 43  maxDD %7.0
+11-28 04:43:28   donchian 15m             -92.68$  işlem  37  kazanma % 41  maxDD %7.7
+11-28 04:43:28   donch+trend 15m         -117.74$  işlem  29  kazanma % 38  maxDD %8.3
+11-28 04:43:28   bollinger 15m           -227.96$  işlem  57  kazanma % 46  maxDD %14.8
+11-28 04:43:31 === BACKTEST 1h (789 mum) | al-ve-tut: -503.48$
+11-28 04:43:31   ema20/50 1h              +81.47$  işlem  12  kazanma % 58  maxDD %3.5
+11-28 04:43:31   donch+trend 1h           +58.41$  işlem  26  kazanma % 46  maxDD %3.7
+11-28 04:43:31   donchian 1h              +12.34$  işlem  35  kazanma % 43  maxDD %4.7
+11-28 04:43:31   donch+hacim 1h           +12.34$  işlem  35  kazanma % 43  maxDD %4.7
+11-28 04:43:31   rsi+sma200 1h            -21.12$  işlem  11  kazanma % 55  maxDD %2.2
+11-28 04:43:31   bollinger 1h            -199.95$  işlem  48  kazanma % 50  maxDD %14.3
+11-28 04:43:31 CANLI başladı, bitiş 12-02 04:43, 12 hesap x 2000.0$
+11-28 04:43:31 haber: Kalshi turns to small businesses as legal battles threaten forecasts on sports
+11-28 04:43:31 haber: Bitcoin 'death cross' is coming. Here's what happened after previous 13.
+11-28 04:43:31 haber: Bitcoin on course to end seven-week losing streak while trailing stock rebound 
+11-28 04:43:31 haber: Live updates: Bitcoin's Thanksgiving gains prove fleeting
+11-28 04:43:31 haber: Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin
+11-28 04:43:31 haber: Injective asks SEC to allow order books for tokenized stock trading
+11-28 04:43:31 haber: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
+11-28 04:43:31 haber: Tether can freeze stolen crypto in minutes. Getting it back can take years.
+11-28 04:43:31 haber: Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound
+11-28 04:43:31 haber: Monero suffers biggest single-day slide in over 5 months. Here’s why
+11-28 04:43:31 haber: Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
+11-28 04:43:31 haber: Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
+11-28 04:43:31 haber: Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
+11-28 04:43:31 haber: A tiny payment can expose the IP address behind a bitcoin wallet, developer finds
+11-28 04:43:31 haber: Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases
+11-28 04:43:31 haber: Crypto for Advisors: Four questions to ask before trusting a crypto exchange
+11-28 04:43:31 haber: Spain gives anti-laundering unit power to freeze crypto accounts without a judge
+11-28 04:43:31 haber: Standard Chartered's Zodia Custody suffers data breach, exposing client information
+11-28 04:43:31 haber: Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
+11-28 04:43:31 haber: Hong Kong-based crypto trading firm Auros is winding down operations
+11-28 04:43:31 haber: Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
+11-28 04:43:31 haber: Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
+11-28 04:43:31 haber: New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
+11-28 04:43:31 haber: Here’s what happened in crypto today
+11-28 04:43:31 haber: Franklin Templeton makes room for HYPE in crypto index ETF
+11-28 04:43:31 haber: Bitcoin whales pile into BTC despite shrinking profit cushion
+11-28 04:43:31 haber: China sets March 2027 rollout for blockchain identity regulations
+11-28 04:43:31 haber: Bitcoin price drops below $59K as Anthropic joins tech stock rebound
+11-28 04:43:31 haber: What was Coinbase worth while Nasdaq was closed?
+11-28 04:43:31 haber: Binance to launch tokenized IPO program after regulatory approval: Yi He
+11-28 04:43:31 haber: Brazil’s stock exchange pushes stablecoin launch back to 2027
+11-28 04:43:31 haber: Austria-supervised crypto firms report 20.4B euros in H1 trading volume
+11-28 04:43:31 haber: Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives
+11-28 04:43:31 haber: Bluefin to shut down perps, refocus on spot trading and tokenized RWAs
+11-28 04:43:31 haber: ESMA to overhaul EU’s MiCA crypto register in 2027
+11-28 04:43:31 haber: New York AG secures $1.37B court judgment against NovaTech founders
+11-28 04:43:31 haber: Japan’s crypto security group taps SEAL to speed up hack response
+11-28 04:43:31 haber: Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
+11-28 04:43:31 haber: AI is driving a flood of crypto bug reports. Now it’s helping sort them
+11-28 04:43:31 haber: Privacy coins face diverging fortunes as KuCoin moves to drop Monero
+11-28 04:43:31 haber: ‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express
+11-28 04:43:31 haber: BNB Chain details new layer-1 for trading, private finance and AI
+11-28 04:43:31 haber: Binance completes withdrawal recovery four weeks after $6.3B hack
+11-28 04:43:31 haber: UK is ‘getting it wrong’ on DeFi regulation, says Coinbase
+11-28 04:43:31 haber: Japan weighs tighter oversight of DeFi, self-custodial wallets
+11-28 04:43:31 haber: Spain moves to grant financial watchdog power to freeze crypto accounts
+11-28 04:43:35 === SKOR 04:43 BTC 60196 | al-ve-tut: -3.96$
+11-28 04:43:35   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   donchian 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:43:35   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:25 state yüklendi, açık pozisyon 0
+11-28 04:44:25 CANLI başladı, bitiş 12-02 04:43, 12 hesap x 2000.0$
+11-28 04:44:25 haber: Kalshi turns to small businesses as legal battles threaten forecasts on sports
+11-28 04:44:25 haber: Bitcoin 'death cross' is coming. Here's what happened after previous 13.
+11-28 04:44:25 haber: Bitcoin on course to end seven-week losing streak while trailing stock rebound 
+11-28 04:44:25 haber: Live updates: Bitcoin's Thanksgiving gains prove fleeting
+11-28 04:44:25 haber: Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin
+11-28 04:44:25 haber: Injective asks SEC to allow order books for tokenized stock trading
+11-28 04:44:25 haber: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
+11-28 04:44:25 haber: Tether can freeze stolen crypto in minutes. Getting it back can take years.
+11-28 04:44:25 haber: Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound
+11-28 04:44:25 haber: Monero suffers biggest single-day slide in over 5 months. Here’s why
+11-28 04:44:25 haber: Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
+11-28 04:44:25 haber: Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
+11-28 04:44:25 haber: Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
+11-28 04:44:25 haber: A tiny payment can expose the IP address behind a bitcoin wallet, developer finds
+11-28 04:44:25 haber: Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases
+11-28 04:44:25 haber: Crypto for Advisors: Four questions to ask before trusting a crypto exchange
+11-28 04:44:25 haber: Spain gives anti-laundering unit power to freeze crypto accounts without a judge
+11-28 04:44:25 haber: Standard Chartered's Zodia Custody suffers data breach, exposing client information
+11-28 04:44:25 haber: Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
+11-28 04:44:25 haber: Hong Kong-based crypto trading firm Auros is winding down operations
+11-28 04:44:25 haber: Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
+11-28 04:44:25 haber: Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
+11-28 04:44:25 haber: New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
+11-28 04:44:25 haber: Here’s what happened in crypto today
+11-28 04:44:25 haber: Franklin Templeton makes room for HYPE in crypto index ETF
+11-28 04:44:25 haber: Bitcoin whales pile into BTC despite shrinking profit cushion
+11-28 04:44:25 haber: China sets March 2027 rollout for blockchain identity regulations
+11-28 04:44:25 haber: Bitcoin price drops below $59K as Anthropic joins tech stock rebound
+11-28 04:44:25 haber: What was Coinbase worth while Nasdaq was closed?
+11-28 04:44:25 haber: Binance to launch tokenized IPO program after regulatory approval: Yi He
+11-28 04:44:25 haber: Brazil’s stock exchange pushes stablecoin launch back to 2027
+11-28 04:44:25 haber: Austria-supervised crypto firms report 20.4B euros in H1 trading volume
+11-28 04:44:25 haber: Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives
+11-28 04:44:25 haber: Bluefin to shut down perps, refocus on spot trading and tokenized RWAs
+11-28 04:44:25 haber: ESMA to overhaul EU’s MiCA crypto register in 2027
+11-28 04:44:25 haber: New York AG secures $1.37B court judgment against NovaTech founders
+11-28 04:44:25 haber: Japan’s crypto security group taps SEAL to speed up hack response
+11-28 04:44:25 haber: Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
+11-28 04:44:25 haber: AI is driving a flood of crypto bug reports. Now it’s helping sort them
+11-28 04:44:25 haber: Privacy coins face diverging fortunes as KuCoin moves to drop Monero
+11-28 04:44:25 haber: ‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express
+11-28 04:44:25 haber: BNB Chain details new layer-1 for trading, private finance and AI
+11-28 04:44:25 haber: Binance completes withdrawal recovery four weeks after $6.3B hack
+11-28 04:44:25 haber: UK is ‘getting it wrong’ on DeFi regulation, says Coinbase
+11-28 04:44:25 haber: Japan weighs tighter oversight of DeFi, self-custodial wallets
+11-28 04:44:25 haber: Spain moves to grant financial watchdog power to freeze crypto accounts
+11-28 04:44:29 === SKOR 04:44 BTC 60191 | al-ve-tut: -4.11$
+11-28 04:44:29   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   donchian 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:44:29   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:45:55 state yüklendi, açık pozisyon 0
+11-28 04:45:55 CANLI başladı, bitiş 12-02 04:43, 12 hesap x 2000.0$
+11-28 04:45:57 haber: Kalshi turns to small businesses as legal battles threaten forecasts on sports
+11-28 04:45:57 haber: Bitcoin 'death cross' is coming. Here's what happened after previous 13.
+11-28 04:45:57 haber: Bitcoin on course to end seven-week losing streak while trailing stock rebound 
+11-28 04:45:57 haber: Live updates: Bitcoin's Thanksgiving gains prove fleeting
+11-28 04:45:57 haber: Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin
+11-28 04:45:57 haber: Injective asks SEC to allow order books for tokenized stock trading
+11-28 04:45:57 haber: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
+11-28 04:45:57 haber: Tether can freeze stolen crypto in minutes. Getting it back can take years.
+11-28 04:45:57 haber: Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound
+11-28 04:45:57 haber: Monero suffers biggest single-day slide in over 5 months. Here’s why
+11-28 04:45:57 haber: Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
+11-28 04:45:57 haber: Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
+11-28 04:45:57 haber: Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
+11-28 04:45:57 haber: A tiny payment can expose the IP address behind a bitcoin wallet, developer finds
+11-28 04:45:57 haber: Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases
+11-28 04:45:57 haber: Crypto for Advisors: Four questions to ask before trusting a crypto exchange
+11-28 04:45:57 haber: Spain gives anti-laundering unit power to freeze crypto accounts without a judge
+11-28 04:45:57 haber: Standard Chartered's Zodia Custody suffers data breach, exposing client information
+11-28 04:45:57 haber: Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
+11-28 04:45:57 haber: Hong Kong-based crypto trading firm Auros is winding down operations
+11-28 04:45:57 haber: Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
+11-28 04:45:57 haber: Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
+11-28 04:45:57 haber: New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
+11-28 04:45:57 haber: Here’s what happened in crypto today
+11-28 04:45:57 haber: Franklin Templeton makes room for HYPE in crypto index ETF
+11-28 04:45:57 haber: Bitcoin whales pile into BTC despite shrinking profit cushion
+11-28 04:45:57 haber: China sets March 2027 rollout for blockchain identity regulations
+11-28 04:45:57 haber: Bitcoin price drops below $59K as Anthropic joins tech stock rebound
+11-28 04:45:57 haber: What was Coinbase worth while Nasdaq was closed?
+11-28 04:45:57 haber: Binance to launch tokenized IPO program after regulatory approval: Yi He
+11-28 04:45:57 haber: Brazil’s stock exchange pushes stablecoin launch back to 2027
+11-28 04:45:57 haber: Austria-supervised crypto firms report 20.4B euros in H1 trading volume
+11-28 04:45:57 haber: Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives
+11-28 04:45:57 haber: Bluefin to shut down perps, refocus on spot trading and tokenized RWAs
+11-28 04:45:57 haber: ESMA to overhaul EU’s MiCA crypto register in 2027
+11-28 04:45:57 haber: New York AG secures $1.37B court judgment against NovaTech founders
+11-28 04:45:57 haber: Japan’s crypto security group taps SEAL to speed up hack response
+11-28 04:45:57 haber: Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
+11-28 04:45:57 haber: AI is driving a flood of crypto bug reports. Now it’s helping sort them
+11-28 04:45:57 haber: Privacy coins face diverging fortunes as KuCoin moves to drop Monero
+11-28 04:45:57 haber: ‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express
+11-28 04:45:57 haber: BNB Chain details new layer-1 for trading, private finance and AI
+11-28 04:45:57 haber: Binance completes withdrawal recovery four weeks after $6.3B hack
+11-28 04:45:57 haber: UK is ‘getting it wrong’ on DeFi regulation, says Coinbase
+11-28 04:45:57 haber: Japan weighs tighter oversight of DeFi, self-custodial wallets
+11-28 04:45:57 haber: Spain moves to grant financial watchdog power to freeze crypto accounts
+11-28 04:46:01 === SKOR 04:45 BTC 60181 | al-ve-tut: -4.45$
+11-28 04:46:01   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   donchian 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:46:01   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:00:50 AÇ bollinger 1h SHORT @ 60187  miktar 0.0186  stop 61261  hedef 58576
+11-28 05:15:39 AÇ donchian 15m LONG @ 60240  miktar 0.0329  stop 60015  hedef 60578
+11-28 05:45:21 KAPAT donchian 15m LONG stop @ 59982  pnl -12.44$  bakiye 1987.56
+11-28 05:46:27 === SKOR 05:46 BTC 59982 | al-ve-tut: -11.00$
+11-28 05:46:27   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 05:46:27   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 05:46:27   donchian 15m             -12.44$  işlem   1  kazanma %  0  maxDD %0.6
+11-28 06:47:00 === SKOR 06:46 BTC 59938 | al-ve-tut: -12.44$
+11-28 06:47:00   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 06:47:00   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 06:47:00   donchian 15m             -12.44$  işlem   1  kazanma %  0  maxDD %0.6
+11-28 07:47:26 === SKOR 07:47 BTC 60023 | al-ve-tut: -9.66$
+11-28 07:47:26   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 07:47:26   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 07:47:26   donchian 15m             -12.44$  işlem   1  kazanma %  0  maxDD %0.6
+11-28 08:16:02 AÇ donchian 15m SHORT @ 59782  miktar 0.0329  stop 59997  hedef 59459
+11-28 08:16:02 AÇ donch+hacim 15m SHORT @ 59782  miktar 0.0331  stop 59997  hedef 59459
+11-28 08:16:02 AÇ donch+trend 15m SHORT @ 59782  miktar 0.0331  stop 59997  hedef 59459
+11-28 08:16:02 AÇ bollinger 15m LONG @ 59782  miktar 0.0331  stop 59567  hedef 60105
+11-28 08:47:51 === SKOR 08:47 BTC 59810 | al-ve-tut: -16.63$
+11-28 08:47:51   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 08:47:51   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 08:47:51   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 08:47:51   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 08:47:51   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık LONG]
+11-28 08:47:51   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 08:47:51   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 08:47:51   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 08:47:51   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 08:47:51   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 08:47:51   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 08:47:51   donchian 15m             -12.44$  işlem   1  kazanma %  0  maxDD %0.6 [açık SHORT]
+11-28 09:00:35 KAPAT bollinger 1h SHORT çıkış sinyali @ 59738  pnl +6.11$  bakiye 2006.11
+11-28 09:45:04 KAPAT bollinger 15m LONG çıkış sinyali @ 59882  pnl -0.65$  bakiye 1999.35
+11-28 09:48:18 === SKOR 09:48 BTC 59865 | al-ve-tut: -14.85$
+11-28 09:48:18   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 09:48:18   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 09:48:18   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 09:48:18   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 09:48:18   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 09:48:18   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 09:48:18   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 09:48:18   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 09:48:18   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 09:48:18   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 09:48:18   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0
+11-28 09:48:18   donchian 15m             -12.44$  işlem   1  kazanma %  0  maxDD %0.6 [açık SHORT]
+11-28 10:01:01 GÜNLÜK en iyi: bollinger 1h +6$, ema20/50 15m +0$, donch+hacim 15m +0$ | al-ve-tut -18$
+11-28 10:08:25 KAPAT donchian 15m SHORT hedef @ 59395  pnl +8.80$  bakiye 1996.36
+11-28 10:08:25 KAPAT donch+hacim 15m SHORT hedef @ 59395  pnl +8.86$  bakiye 2008.86
+11-28 10:08:25 KAPAT donch+trend 15m SHORT hedef @ 59395  pnl +8.86$  bakiye 2008.86
+11-28 10:16:20 state yüklendi, açık pozisyon 0
+11-28 10:16:20 CANLI başladı, bitiş 12-02 04:43, 12 hesap x 2000.0$
+11-28 10:16:20 haber: Kalshi turns to small businesses as legal battles threaten forecasts on sports
+11-28 10:16:20 haber: Bitcoin 'death cross' is coming. Here's what happened after previous 13.
+11-28 10:16:20 haber: Bitcoin on course to end seven-week losing streak while trailing stock rebound 
+11-28 10:16:20 haber: Live updates: Bitcoin's Thanksgiving gains prove fleeting
+11-28 10:16:20 haber: Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin
+11-28 10:16:20 haber: Injective asks SEC to allow order books for tokenized stock trading
+11-28 10:16:20 haber: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
+11-28 10:16:20 haber: Tether can freeze stolen crypto in minutes. Getting it back can take years.
+11-28 10:16:20 haber: Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound
+11-28 10:16:20 haber: Monero suffers biggest single-day slide in over 5 months. Here’s why
+11-28 10:16:20 haber: Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
+11-28 10:16:20 haber: Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
+11-28 10:16:20 haber: Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
+11-28 10:16:20 haber: A tiny payment can expose the IP address behind a bitcoin wallet, developer finds
+11-28 10:16:20 haber: Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases
+11-28 10:16:20 haber: Crypto for Advisors: Four questions to ask before trusting a crypto exchange
+11-28 10:16:20 haber: Spain gives anti-laundering unit power to freeze crypto accounts without a judge
+11-28 10:16:20 haber: Standard Chartered's Zodia Custody suffers data breach, exposing client information
+11-28 10:16:20 haber: Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
+11-28 10:16:20 haber: Hong Kong-based crypto trading firm Auros is winding down operations
+11-28 10:16:20 haber: Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
+11-28 10:16:20 haber: Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
+11-28 10:16:20 haber: New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
+11-28 10:16:21 haber: Here’s what happened in crypto today
+11-28 10:16:21 haber: Franklin Templeton makes room for HYPE in crypto index ETF
+11-28 10:16:21 haber: Bitcoin whales pile into BTC despite shrinking profit cushion
+11-28 10:16:21 haber: China sets March 2027 rollout for blockchain identity regulations
+11-28 10:16:21 haber: Bitcoin price drops below $59K as Anthropic joins tech stock rebound
+11-28 10:16:21 haber: What was Coinbase worth while Nasdaq was closed?
+11-28 10:16:21 haber: Binance to launch tokenized IPO program after regulatory approval: Yi He
+11-28 10:16:21 haber: Brazil’s stock exchange pushes stablecoin launch back to 2027
+11-28 10:16:21 haber: Austria-supervised crypto firms report 20.4B euros in H1 trading volume
+11-28 10:16:21 haber: Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives
+11-28 10:16:21 haber: Bluefin to shut down perps, refocus on spot trading and tokenized RWAs
+11-28 10:16:21 haber: ESMA to overhaul EU’s MiCA crypto register in 2027
+11-28 10:16:21 haber: New York AG secures $1.37B court judgment against NovaTech founders
+11-28 10:16:21 haber: Japan’s crypto security group taps SEAL to speed up hack response
+11-28 10:16:21 haber: Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
+11-28 10:16:21 haber: AI is driving a flood of crypto bug reports. Now it’s helping sort them
+11-28 10:16:21 haber: Privacy coins face diverging fortunes as KuCoin moves to drop Monero
+11-28 10:16:21 haber: ‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express
+11-28 10:16:21 haber: BNB Chain details new layer-1 for trading, private finance and AI
+11-28 10:16:21 haber: Binance completes withdrawal recovery four weeks after $6.3B hack
+11-28 10:16:21 haber: UK is ‘getting it wrong’ on DeFi regulation, says Coinbase
+11-28 10:16:21 haber: Japan weighs tighter oversight of DeFi, self-custodial wallets
+11-28 10:16:21 haber: Spain moves to grant financial watchdog power to freeze crypto accounts
+11-28 10:16:24 === SKOR 10:16 BTC 59558 | al-ve-tut: -24.94$
+11-28 10:16:24   donch+hacim 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 10:16:24   donch+trend 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 10:16:24   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 10:16:24   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 10:16:24   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 10:16:24   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 10:16:24   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 10:16:24   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 10:16:24   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 10:16:24   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 10:16:24   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0
+11-28 10:16:24   donchian 15m              -3.64$  işlem   2  kazanma % 50  maxDD %0.6
+11-28 11:16:46 haber: Binance receives in-principle approval, plans Asia hub in Bhutan
+11-28 11:16:50 === SKOR 11:16 BTC 59552 | al-ve-tut: -25.12$
+11-28 11:16:50   donch+hacim 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 11:16:50   donch+trend 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 11:16:50   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 11:16:50   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 11:16:50   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 11:16:50   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 11:16:50   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 11:16:50   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 11:16:50   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 11:16:50   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 11:16:50   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0
+11-28 11:16:50   donchian 15m              -3.64$  işlem   2  kazanma % 50  maxDD %0.6
+11-28 12:17:18 === SKOR 12:17 BTC 59619 | al-ve-tut: -22.92$
+11-28 12:17:18   donch+hacim 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 12:17:18   donch+trend 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 12:17:18   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 12:17:18   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 12:17:18   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 12:17:18   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 12:17:18   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 12:17:18   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 12:17:18   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 12:17:18   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 12:17:18   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0
+11-28 12:17:18   donchian 15m              -3.64$  işlem   2  kazanma % 50  maxDD %0.6
+11-28 13:17:53 haber: Trump-linked crypto token WLFI plunges 50% to record lows
+11-28 13:17:53 NEGATİF HABER -> 1 saat yeni giriş yok: ['Trump-linked crypto token WLFI plunges 50% to record lows']
+11-28 13:17:56 === SKOR 13:17 BTC 59432 | al-ve-tut: -29.06$
+11-28 13:17:56   donch+hacim 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 13:17:56   donch+trend 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 13:17:56   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 13:17:56   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 13:17:56   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 13:17:56   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 13:17:56   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 13:17:56   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 13:17:56   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 13:17:56   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 13:17:56   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0
+11-28 13:17:56   donchian 15m              -3.64$  işlem   2  kazanma % 50  maxDD %0.6
+11-28 14:18:44 haber: ASEAN+3 agrees on initiative to explore crypto payments cooperation
+11-28 14:18:44 haber: Binance plans Asia hub in Bhutan, receives preliminary approval
+11-28 14:18:48 === SKOR 14:18 BTC 59268 | al-ve-tut: -34.45$
+11-28 14:18:48   donch+hacim 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 14:18:48   donch+trend 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 14:18:48   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 14:18:48   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 14:18:48   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 14:18:48   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 14:18:48   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 14:18:48   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 14:18:48   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 14:18:48   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 14:18:48   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0
+11-28 14:18:48   donchian 15m              -3.64$  işlem   2  kazanma % 50  maxDD %0.6
+11-28 15:19:16 === SKOR 15:19 BTC 59350 | al-ve-tut: -31.75$
+11-28 15:19:16   donch+hacim 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 15:19:16   donch+trend 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 15:19:16   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 15:19:16   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 15:19:16   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 15:19:16   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 15:19:16   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 15:19:16   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 15:19:16   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 15:19:16   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 15:19:16   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0
+11-28 15:19:16   donchian 15m              -3.64$  işlem   2  kazanma % 50  maxDD %0.6
+11-28 16:19:42 haber: Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value
+11-28 16:19:47 === SKOR 16:19 BTC 59155 | al-ve-tut: -38.15$
+11-28 16:19:47   donch+hacim 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 16:19:47   donch+trend 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0
+11-28 16:19:47   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 16:19:47   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 16:19:47   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 16:19:47   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 16:19:47   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 16:19:47   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 16:19:47   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 16:19:47   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 16:19:47   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0
+11-28 16:19:47   donchian 15m              -3.64$  işlem   2  kazanma % 50  maxDD %0.6
+11-28 16:45:46 AÇ donchian 15m SHORT @ 59039  miktar 0.0335  stop 59353  hedef 58567
+11-28 16:45:47 AÇ donch+hacim 15m SHORT @ 59039  miktar 0.0337  stop 59353  hedef 58567
+11-28 16:45:47 AÇ donch+trend 15m SHORT @ 59039  miktar 0.0337  stop 59353  hedef 58567
+11-28 16:45:47 AÇ bollinger 15m LONG @ 59039  miktar 0.0335  stop 58724  hedef 59511
+11-28 17:20:22 haber: Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.
+11-28 17:20:22 haber: Justin Sun calls for Trump family-linked WLFI token to be delisted
+11-28 17:20:27 === SKOR 17:20 BTC 59201 | al-ve-tut: -36.64$
+11-28 17:20:27   donch+hacim 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0 [açık SHORT]
+11-28 17:20:27   donch+trend 15m           +8.86$  işlem   1  kazanma %100  maxDD %0.0 [açık SHORT]
+11-28 17:20:27   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 17:20:27   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 17:20:27   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 17:20:27   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 17:20:27   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 17:20:27   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 17:20:27   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 17:20:27   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 17:20:27   bollinger 15m             -0.65$  işlem   1  kazanma %  0  maxDD %0.0 [açık LONG]
+11-28 17:20:27   donchian 15m              -3.64$  işlem   2  kazanma % 50  maxDD %0.6 [açık SHORT]
+11-28 17:30:08 KAPAT bollinger 15m LONG çıkış sinyali @ 59306  pnl +5.00$  bakiye 2004.36
+11-28 17:39:53 KAPAT donchian 15m SHORT stop @ 59435  pnl -17.22$  bakiye 1979.14
+11-28 17:39:53 KAPAT donch+hacim 15m SHORT stop @ 59435  pnl -17.33$  bakiye 1991.53
+11-28 17:39:53 KAPAT donch+trend 15m SHORT stop @ 59435  pnl -17.33$  bakiye 1991.53
+11-28 18:20:53 === SKOR 18:20 BTC 59386 | al-ve-tut: -30.59$
+11-28 18:20:53   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 18:20:53   bollinger 15m             +4.36$  işlem   2  kazanma % 50  maxDD %0.0
+11-28 18:20:53   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 18:20:53   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 18:20:53   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 18:20:53   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 18:20:53   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 18:20:53   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 18:20:53   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 18:20:53   donch+hacim 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9
+11-28 18:20:53   donch+trend 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9
+11-28 18:20:53   donchian 15m             -20.86$  işlem   3  kazanma % 33  maxDD %1.0
+11-28 19:00:54 AÇ donchian 15m LONG @ 59497  miktar 0.0329  stop 59177  hedef 59977
+11-28 19:00:54 AÇ donch+hacim 15m LONG @ 59497  miktar 0.0331  stop 59177  hedef 59977
+11-28 19:21:26 haber: Tether adds $10 million in Bitdeer stock after holding through an 87% drop
+11-28 19:21:31 === SKOR 19:21 BTC 59430 | al-ve-tut: -29.13$
+11-28 19:21:31   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 19:21:31   bollinger 15m             +4.36$  işlem   2  kazanma % 50  maxDD %0.0
+11-28 19:21:31   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 19:21:31   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 19:21:31   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 19:21:31   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 19:21:31   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 19:21:31   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 19:21:31   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 19:21:31   donch+hacim 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9 [açık LONG]
+11-28 19:21:31   donch+trend 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9
+11-28 19:21:31   donchian 15m             -20.86$  işlem   3  kazanma % 33  maxDD %1.0 [açık LONG]
+11-28 20:15:25 AÇ rsi+sma200 15m SHORT @ 59625  miktar 0.0332  stop 59921  hedef 59181
+11-28 20:21:56 === SKOR 20:21 BTC 59591 | al-ve-tut: -23.83$
+11-28 20:21:56   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 20:21:56   bollinger 15m             +4.36$  işlem   2  kazanma % 50  maxDD %0.0
+11-28 20:21:56   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 20:21:56   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 20:21:56   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 20:21:56   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 20:21:56   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 20:21:56   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 20:21:56   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 20:21:56   donch+hacim 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9 [açık LONG]
+11-28 20:21:56   donch+trend 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9
+11-28 20:21:56   donchian 15m             -20.86$  işlem   3  kazanma % 33  maxDD %1.0 [açık LONG]
+11-28 21:22:28 === SKOR 21:22 BTC 59429 | al-ve-tut: -29.18$
+11-28 21:22:28   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 21:22:28   bollinger 15m             +4.36$  işlem   2  kazanma % 50  maxDD %0.0
+11-28 21:22:28   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 21:22:28   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 21:22:28   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 21:22:28   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 21:22:28   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 21:22:28   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 21:22:28   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 21:22:28   donch+hacim 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9 [açık LONG]
+11-28 21:22:28   donch+trend 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9
+11-28 21:22:28   donchian 15m             -20.86$  işlem   3  kazanma % 33  maxDD %1.0 [açık LONG]
+11-28 22:15:29 KAPAT donchian 15m LONG çıkış sinyali @ 59314  pnl -9.93$  bakiye 1969.21
+11-28 22:15:29 KAPAT donch+hacim 15m LONG çıkış sinyali @ 59314  pnl -9.99$  bakiye 1981.53
+11-28 22:23:02 haber: Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization
+11-28 22:23:06 === SKOR 22:23 BTC 59342 | al-ve-tut: -32.02$
+11-28 22:23:06   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 22:23:06   bollinger 15m             +4.36$  işlem   2  kazanma % 50  maxDD %0.0
+11-28 22:23:06   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 22:23:06   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 22:23:06   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 22:23:06   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 22:23:06   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 22:23:06   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 22:23:06   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 22:23:06   donch+trend 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9
+11-28 22:23:06   donch+hacim 15m          -18.47$  işlem   3  kazanma % 33  maxDD %1.4
+11-28 22:23:06   donchian 15m             -30.79$  işlem   4  kazanma % 25  maxDD %1.5
+11-28 23:23:31 === SKOR 23:23 BTC 59296 | al-ve-tut: -33.53$
+11-28 23:23:31   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-28 23:23:31   bollinger 15m             +4.36$  işlem   2  kazanma % 50  maxDD %0.0
+11-28 23:23:31   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 23:23:31   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-28 23:23:31   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 23:23:31   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 23:23:31   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 23:23:31   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 23:23:31   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 23:23:31   donch+trend 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9
+11-28 23:23:31   donch+hacim 15m          -18.47$  işlem   3  kazanma % 33  maxDD %1.4
+11-28 23:23:31   donchian 15m             -30.79$  işlem   4  kazanma % 25  maxDD %1.5
+11-28 23:31:00 KAPAT rsi+sma200 15m SHORT çıkış sinyali @ 59312  pnl +6.44$  bakiye 2006.44
+11-29 00:23:48 === SKOR 00:23 BTC 59312 | al-ve-tut: -33.01$
+11-29 00:23:48   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 00:23:48   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 00:23:48   bollinger 15m             +4.36$  işlem   2  kazanma % 50  maxDD %0.0
+11-29 00:23:48   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 00:23:48   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 00:23:48   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 00:23:48   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 00:23:48   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 00:23:48   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 00:23:48   donch+trend 15m           -8.47$  işlem   2  kazanma % 50  maxDD %0.9
+11-29 00:23:48   donch+hacim 15m          -18.47$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 00:23:48   donchian 15m             -30.79$  işlem   4  kazanma % 25  maxDD %1.5
+11-29 00:45:16 AÇ donchian 15m SHORT @ 59177  miktar 0.0329  stop 59359  hedef 58904
+11-29 00:45:16 AÇ donch+hacim 15m SHORT @ 59177  miktar 0.0332  stop 59359  hedef 58904
+11-29 00:45:16 AÇ donch+trend 15m SHORT @ 59177  miktar 0.0333  stop 59359  hedef 58904
+11-29 00:45:16 AÇ bollinger 15m LONG @ 59177  miktar 0.0335  stop 58995  hedef 59450
+11-29 01:00:17 KAPAT donchian 15m SHORT stop @ 59368  pnl -10.20$  bakiye 1959.01
+11-29 01:00:17 KAPAT donch+hacim 15m SHORT stop @ 59368  pnl -10.27$  bakiye 1971.27
+11-29 01:00:17 KAPAT donch+trend 15m SHORT stop @ 59368  pnl -10.32$  bakiye 1981.21
+11-29 01:00:17 KAPAT bollinger 15m LONG çıkış sinyali @ 59300  pnl +0.14$  bakiye 2004.50
+11-29 01:23:57 === SKOR 01:23 BTC 59314 | al-ve-tut: -32.96$
+11-29 01:23:57   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 01:23:57   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 01:23:57   bollinger 15m             +4.50$  işlem   3  kazanma % 67  maxDD %0.0
+11-29 01:23:57   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 01:23:57   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 01:23:57   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 01:23:57   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 01:23:57   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 01:23:57   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 01:23:57   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 01:23:57   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 01:23:57   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0
+11-29 02:24:03 === SKOR 02:23 BTC 59420 | al-ve-tut: -29.46$
+11-29 02:24:03   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 02:24:03   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 02:24:03   bollinger 15m             +4.50$  işlem   3  kazanma % 67  maxDD %0.0
+11-29 02:24:03   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 02:24:03   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 02:24:03   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 02:24:03   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 02:24:03   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 02:24:03   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 02:24:03   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 02:24:03   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 02:24:03   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0
+11-29 03:24:15 === SKOR 03:24 BTC 59190 | al-ve-tut: -37.02$
+11-29 03:24:15   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 03:24:15   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 03:24:15   bollinger 15m             +4.50$  işlem   3  kazanma % 67  maxDD %0.0
+11-29 03:24:15   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 03:24:15   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 03:24:15   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 03:24:15   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 03:24:15   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 03:24:15   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 03:24:15   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 03:24:15   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 03:24:15   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0
+11-29 03:30:40 AÇ bollinger 15m LONG @ 59202  miktar 0.0335  stop 59012  hedef 59488
+11-29 04:24:29 === SKOR 04:24 BTC 59153 | al-ve-tut: -38.22$
+11-29 04:24:29   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 04:24:29   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 04:24:29   bollinger 15m             +4.50$  işlem   3  kazanma % 67  maxDD %0.0 [açık LONG]
+11-29 04:24:29   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 04:24:29   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 04:24:29   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 04:24:29   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 04:24:29   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 04:24:29   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 04:24:29   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 04:24:29   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 04:24:29   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0
+11-29 05:15:59 KAPAT bollinger 15m LONG çıkış sinyali @ 59318  pnl -0.10$  bakiye 2004.40
+11-29 05:24:37 === SKOR 05:24 BTC 59367 | al-ve-tut: -31.19$
+11-29 05:24:37   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 05:24:37   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 05:24:37   bollinger 15m             +4.40$  işlem   4  kazanma % 50  maxDD %0.0
+11-29 05:24:37   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 05:24:37   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 05:24:37   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 05:24:37   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 05:24:37   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 05:24:37   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 05:24:37   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 05:24:37   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 05:24:37   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0
+11-29 06:24:51 === SKOR 06:24 BTC 59303 | al-ve-tut: -33.31$
+11-29 06:24:51   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 06:24:51   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 06:24:51   bollinger 15m             +4.40$  işlem   4  kazanma % 50  maxDD %0.0
+11-29 06:24:51   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 06:24:51   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 06:24:51   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 06:24:51   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 06:24:51   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 06:24:51   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 06:24:51   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 06:24:51   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 06:24:51   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0
+11-29 07:24:58 === SKOR 07:24 BTC 59348 | al-ve-tut: -31.83$
+11-29 07:24:58   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 07:24:58   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 07:24:58   bollinger 15m             +4.40$  işlem   4  kazanma % 50  maxDD %0.0
+11-29 07:24:58   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 07:24:58   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 07:24:58   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 07:24:58   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 07:24:58   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 07:24:58   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 07:24:58   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 07:24:58   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 07:24:58   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0
+11-29 08:25:10 === SKOR 08:25 BTC 59496 | al-ve-tut: -26.96$
+11-29 08:25:10   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0
+11-29 08:25:10   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0
+11-29 08:25:10   bollinger 15m             +4.40$  işlem   4  kazanma % 50  maxDD %0.0
+11-29 08:25:10   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 08:25:10   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 08:25:10   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 08:25:10   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 08:25:10   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 08:25:10   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 08:25:10   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4
+11-29 08:25:10   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 08:25:10   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0
+11-29 08:30:30 AÇ donchian 15m LONG @ 59445  miktar 0.0326  stop 59252  hedef 59733
+11-29 08:30:30 AÇ donch+hacim 15m LONG @ 59445  miktar 0.0328  stop 59252  hedef 59733
+11-29 08:46:03 AÇ bollinger 15m SHORT @ 59527  miktar 0.0333  stop 59721  hedef 59237
+11-29 09:00:03 AÇ ema20/50 15m LONG @ 59577  miktar 0.0332  stop 59377  hedef 59876
+11-29 09:00:03 AÇ donch+trend 15m LONG @ 59577  miktar 0.0329  stop 59377  hedef 59876
+11-29 09:00:03 AÇ rsi+sma200 15m SHORT @ 59577  miktar 0.0333  stop 59777  hedef 59277
+11-29 09:00:06 AÇ bollinger 1h SHORT @ 59577  miktar 0.0333  stop 59990  hedef 58957
+11-29 09:25:55 === SKOR 09:25 BTC 59530 | al-ve-tut: -25.86$
+11-29 09:25:55   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0 [açık SHORT]
+11-29 09:25:55   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0 [açık SHORT]
+11-29 09:25:55   bollinger 15m             +4.40$  işlem   4  kazanma % 50  maxDD %0.0 [açık SHORT]
+11-29 09:25:55   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık LONG]
+11-29 09:25:55   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 09:25:55   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 09:25:55   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 09:25:55   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 09:25:55   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 09:25:55   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4 [açık LONG]
+11-29 09:25:55   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9 [açık LONG]
+11-29 09:25:55   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0 [açık LONG]
+11-29 10:00:19 GÜNLÜK en iyi: rsi+sma200 15m +6$, bollinger 1h +6$, bollinger 15m +4$ | al-ve-tut -28$
+11-29 10:26:10 === SKOR 10:26 BTC 59538 | al-ve-tut: -25.58$
+11-29 10:26:10   rsi+sma200 15m            +6.44$  işlem   1  kazanma %100  maxDD %0.0 [açık SHORT]
+11-29 10:26:10   bollinger 1h              +6.11$  işlem   1  kazanma %100  maxDD %0.0 [açık SHORT]
+11-29 10:26:10   bollinger 15m             +4.40$  işlem   4  kazanma % 50  maxDD %0.0 [açık SHORT]
+11-29 10:26:10   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık LONG]
+11-29 10:26:10   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 10:26:10   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 10:26:10   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 10:26:10   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 10:26:10   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 10:26:10   donch+trend 15m          -18.79$  işlem   3  kazanma % 33  maxDD %1.4 [açık LONG]
+11-29 10:26:10   donch+hacim 15m          -28.73$  işlem   4  kazanma % 25  maxDD %1.9 [açık LONG]
+11-29 10:26:10   donchian 15m             -40.99$  işlem   5  kazanma % 20  maxDD %2.0 [açık LONG]
+11-29 10:56:16 KAPAT ema20/50 15m LONG stop @ 59372  pnl -10.77$  bakiye 1989.23
+11-29 10:56:16 KAPAT donch+trend 15m LONG stop @ 59372  pnl -10.67$  bakiye 1970.54
+11-29 11:00:33 KAPAT donchian 15m LONG çıkış sinyali @ 59381  pnl -5.95$  bakiye 1953.06
+11-29 11:00:33 KAPAT donch+hacim 15m LONG çıkış sinyali @ 59381  pnl -5.98$  bakiye 1965.28
+11-29 11:00:33 KAPAT bollinger 15m SHORT çıkış sinyali @ 59381  pnl +0.92$  bakiye 2005.32
+11-29 11:15:34 AÇ bollinger 15m LONG @ 59322  miktar 0.0335  stop 59091  hedef 59667
+11-29 11:22:00 KAPAT rsi+sma200 15m SHORT hedef @ 59264  pnl +6.48$  bakiye 2012.92
+11-29 11:23:06 KAPAT bollinger 15m LONG stop @ 58743  pnl -23.33$  bakiye 1981.99
+11-29 11:23:09 KAPAT bollinger 1h SHORT hedef @ 58758  pnl +23.35$  bakiye 2029.47
+11-29 11:26:19 haber: Musk says Google is interested in renting more computing capacity from SpaceX
+11-29 11:26:24 === SKOR 11:26 BTC 58738 | al-ve-tut: -51.88$
+11-29 11:26:24   bollinger 1h             +29.47$  işlem   2  kazanma %100  maxDD %0.0
+11-29 11:26:24   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 11:26:24   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 11:26:24   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 11:26:24   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 11:26:24   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 11:26:24   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 11:26:24   ema20/50 15m             -10.77$  işlem   1  kazanma %  0  maxDD %0.5
+11-29 11:26:24   bollinger 15m            -18.01$  işlem   6  kazanma % 50  maxDD %1.2
+11-29 11:26:24   donch+trend 15m          -29.46$  işlem   4  kazanma % 25  maxDD %1.9
+11-29 11:26:24   donch+hacim 15m          -34.72$  işlem   5  kazanma % 20  maxDD %2.2
+11-29 11:26:24   donchian 15m             -46.94$  işlem   6  kazanma % 17  maxDD %2.3
+11-29 11:30:39 AÇ ema20/50 15m SHORT @ 58835  miktar 0.0335  stop 59181  hedef 58315
+11-29 11:30:39 AÇ donchian 15m SHORT @ 58835  miktar 0.0329  stop 59181  hedef 58315
+11-29 11:30:39 AÇ donch+hacim 15m SHORT @ 58835  miktar 0.0331  stop 59181  hedef 58315
+11-29 11:30:39 AÇ donch+trend 15m SHORT @ 58835  miktar 0.0332  stop 59181  hedef 58315
+11-29 11:30:39 AÇ bollinger 15m LONG @ 58835  miktar 0.0334  stop 58488  hedef 59354
+11-29 12:00:43 AÇ donchian 1h SHORT @ 58729  miktar 0.0337  stop 59222  hedef 57989
+11-29 12:00:44 AÇ donch+hacim 1h SHORT @ 58729  miktar 0.0337  stop 59222  hedef 57989
+11-29 12:00:44 AÇ donch+trend 1h SHORT @ 58729  miktar 0.0337  stop 59222  hedef 57989
+11-29 12:00:44 AÇ bollinger 1h LONG @ 58729  miktar 0.0342  stop 58236  hedef 59468
+11-29 12:26:31 === SKOR 12:26 BTC 58757 | al-ve-tut: -51.23$
+11-29 12:26:31   bollinger 1h             +29.47$  işlem   2  kazanma %100  maxDD %0.0 [açık LONG]
+11-29 12:26:31   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 12:26:31   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 12:26:31   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 12:26:31   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 12:26:31   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 12:26:31   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 12:26:31   ema20/50 15m             -10.77$  işlem   1  kazanma %  0  maxDD %0.5 [açık SHORT]
+11-29 12:26:31   bollinger 15m            -18.01$  işlem   6  kazanma % 50  maxDD %1.2 [açık LONG]
+11-29 12:26:31   donch+trend 15m          -29.46$  işlem   4  kazanma % 25  maxDD %1.9 [açık SHORT]
+11-29 12:26:31   donch+hacim 15m          -34.72$  işlem   5  kazanma % 20  maxDD %2.2 [açık SHORT]
+11-29 12:26:31   donchian 15m             -46.94$  işlem   6  kazanma % 17  maxDD %2.3 [açık SHORT]
+11-29 13:18:17 KAPAT bollinger 15m LONG stop @ 58437  pnl -17.18$  bakiye 1964.81
+11-29 13:27:02 === SKOR 13:26 BTC 58503 | al-ve-tut: -59.58$
+11-29 13:27:02   bollinger 1h             +29.47$  işlem   2  kazanma %100  maxDD %0.0 [açık LONG]
+11-29 13:27:02   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 13:27:02   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 13:27:02   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 13:27:02   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 13:27:02   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 13:27:02   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 13:27:02   ema20/50 15m             -10.77$  işlem   1  kazanma %  0  maxDD %0.5 [açık SHORT]
+11-29 13:27:02   donch+trend 15m          -29.46$  işlem   4  kazanma % 25  maxDD %1.9 [açık SHORT]
+11-29 13:27:02   donch+hacim 15m          -34.72$  işlem   5  kazanma % 20  maxDD %2.2 [açık SHORT]
+11-29 13:27:02   bollinger 15m            -35.19$  işlem   7  kazanma % 43  maxDD %2.0
+11-29 13:27:02   donchian 15m             -46.94$  işlem   6  kazanma % 17  maxDD %2.3 [açık SHORT]
+11-29 14:28:01 haber: Pots Money IBS exploit drains $5.71M in USDT on BNB Chain
+11-29 14:28:06 === SKOR 14:28 BTC 58784 | al-ve-tut: -50.35$
+11-29 14:28:06   bollinger 1h             +29.47$  işlem   2  kazanma %100  maxDD %0.0 [açık LONG]
+11-29 14:28:06   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 14:28:06   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 14:28:06   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 14:28:06   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 14:28:06   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 14:28:06   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 14:28:06   ema20/50 15m             -10.77$  işlem   1  kazanma %  0  maxDD %0.5 [açık SHORT]
+11-29 14:28:06   donch+trend 15m          -29.46$  işlem   4  kazanma % 25  maxDD %1.9 [açık SHORT]
+11-29 14:28:06   donch+hacim 15m          -34.72$  işlem   5  kazanma % 20  maxDD %2.2 [açık SHORT]
+11-29 14:28:06   bollinger 15m            -35.19$  işlem   7  kazanma % 43  maxDD %2.0
+11-29 14:28:06   donchian 15m             -46.94$  işlem   6  kazanma % 17  maxDD %2.3 [açık SHORT]
+11-29 14:45:24 KAPAT donchian 15m SHORT çıkış sinyali @ 59010  pnl -9.64$  bakiye 1943.42
+11-29 14:45:25 KAPAT donch+hacim 15m SHORT çıkış sinyali @ 59010  pnl -9.70$  bakiye 1955.58
+11-29 14:45:25 KAPAT donch+trend 15m SHORT çıkış sinyali @ 59010  pnl -9.72$  bakiye 1960.81
+11-29 14:45:25 AÇ bollinger 15m SHORT @ 59010  miktar 0.0330  stop 59550  hedef 58200
+11-29 15:28:49 haber: AI agents can already move money — who is accountable when they get it wrong?
+11-29 15:28:54 === SKOR 15:28 BTC 58957 | al-ve-tut: -44.66$
+11-29 15:28:54   bollinger 1h             +29.47$  işlem   2  kazanma %100  maxDD %0.0 [açık LONG]
+11-29 15:28:54   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 15:28:54   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 15:28:54   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 15:28:54   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 15:28:54   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0 [açık SHORT]
+11-29 15:28:54   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 15:28:54   ema20/50 15m             -10.77$  işlem   1  kazanma %  0  maxDD %0.5 [açık SHORT]
+11-29 15:28:54   bollinger 15m            -35.19$  işlem   7  kazanma % 43  maxDD %2.0 [açık SHORT]
+11-29 15:28:54   donch+trend 15m          -39.19$  işlem   5  kazanma % 20  maxDD %2.4
+11-29 15:28:54   donch+hacim 15m          -44.42$  işlem   6  kazanma % 17  maxDD %2.7
+11-29 15:28:54   donchian 15m             -56.58$  işlem   7  kazanma % 14  maxDD %2.8
+11-29 16:22:33 KAPAT ema20/50 15m SHORT stop @ 59232  pnl -17.24$  bakiye 1971.98
+11-29 16:22:37 KAPAT donchian 1h SHORT stop @ 59420  pnl -27.28$  bakiye 1972.72
+11-29 16:22:37 KAPAT donch+hacim 1h SHORT stop @ 59420  pnl -27.28$  bakiye 1972.72
+11-29 16:22:37 KAPAT donch+trend 1h SHORT stop @ 59420  pnl -27.28$  bakiye 1972.72
+11-29 16:23:41 KAPAT bollinger 15m SHORT stop @ 59784  pnl -29.43$  bakiye 1935.38
+11-29 16:23:45 KAPAT bollinger 1h LONG hedef @ 59764  pnl +31.35$  bakiye 2060.82
+11-29 16:29:17 haber: Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’
+11-29 16:29:17 haber: Crypto ATM kiosks face potential January deadline in Massachusetts: Report
+11-29 16:29:23 === SKOR 16:29 BTC 59732 | al-ve-tut: -19.22$
+11-29 16:29:23   bollinger 1h             +60.82$  işlem   3  kazanma %100  maxDD %0.0
+11-29 16:29:23   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 16:29:23   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 16:29:23   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 16:29:23   donchian 1h              -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 16:29:23   donch+hacim 1h           -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 16:29:23   donch+trend 1h           -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 16:29:23   ema20/50 15m             -28.02$  işlem   2  kazanma %  0  maxDD %1.4
+11-29 16:29:23   donch+trend 15m          -39.19$  işlem   5  kazanma % 20  maxDD %2.4
+11-29 16:29:23   donch+hacim 15m          -44.42$  işlem   6  kazanma % 17  maxDD %2.7
+11-29 16:29:23   donchian 15m             -56.58$  işlem   7  kazanma % 14  maxDD %2.8
+11-29 16:29:23   bollinger 15m            -64.62$  işlem   8  kazanma % 38  maxDD %3.5
+11-29 16:30:30 AÇ donchian 15m LONG @ 59803  miktar 0.0322  stop 59211  hedef 60691
+11-29 16:30:31 AÇ donch+hacim 15m LONG @ 59803  miktar 0.0324  stop 59211  hedef 60691
+11-29 17:15:05 AÇ ema20/50 15m LONG @ 59596  miktar 0.0303  stop 58946  hedef 60572
+11-29 17:30:32 === SKOR 17:30 BTC 59669 | al-ve-tut: -21.28$
+11-29 17:30:32   bollinger 1h             +60.82$  işlem   3  kazanma %100  maxDD %0.0
+11-29 17:30:32   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 17:30:32   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 17:30:32   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 17:30:32   donchian 1h              -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 17:30:32   donch+hacim 1h           -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 17:30:32   donch+trend 1h           -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 17:30:32   ema20/50 15m             -28.02$  işlem   2  kazanma %  0  maxDD %1.4 [açık LONG]
+11-29 17:30:32   donch+trend 15m          -39.19$  işlem   5  kazanma % 20  maxDD %2.4
+11-29 17:30:32   donch+hacim 15m          -44.42$  işlem   6  kazanma % 17  maxDD %2.7 [açık LONG]
+11-29 17:30:32   donchian 15m             -56.58$  işlem   7  kazanma % 14  maxDD %2.8 [açık LONG]
+11-29 17:30:32   bollinger 15m            -64.62$  işlem   8  kazanma % 38  maxDD %3.5
+11-29 18:30:59 === SKOR 18:30 BTC 59900 | al-ve-tut: -13.69$
+11-29 18:30:59   bollinger 1h             +60.82$  işlem   3  kazanma %100  maxDD %0.0
+11-29 18:30:59   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 18:30:59   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 18:30:59   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 18:30:59   donchian 1h              -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 18:30:59   donch+hacim 1h           -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 18:30:59   donch+trend 1h           -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 18:30:59   ema20/50 15m             -28.02$  işlem   2  kazanma %  0  maxDD %1.4 [açık LONG]
+11-29 18:30:59   donch+trend 15m          -39.19$  işlem   5  kazanma % 20  maxDD %2.4
+11-29 18:30:59   donch+hacim 15m          -44.42$  işlem   6  kazanma % 17  maxDD %2.7 [açık LONG]
+11-29 18:30:59   donchian 15m             -56.58$  işlem   7  kazanma % 14  maxDD %2.8 [açık LONG]
+11-29 18:30:59   bollinger 15m            -64.62$  işlem   8  kazanma % 38  maxDD %3.5
+11-29 19:31:32 === SKOR 19:31 BTC 60042 | al-ve-tut: -9.03$
+11-29 19:31:32   bollinger 1h             +60.82$  işlem   3  kazanma %100  maxDD %0.0
+11-29 19:31:32   rsi+sma200 15m           +12.92$  işlem   2  kazanma %100  maxDD %0.0
+11-29 19:31:32   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 19:31:32   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-29 19:31:32   donchian 1h              -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 19:31:32   donch+hacim 1h           -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 19:31:32   donch+trend 1h           -27.28$  işlem   1  kazanma %  0  maxDD %1.4
+11-29 19:31:32   ema20/50 15m             -28.02$  işlem   2  kazanma %  0  maxDD %1.4 [açık LONG]
+11-29 19:31:32   donch+trend 15m          -39.19$  işlem   5  kazanma % 20  maxDD %2.4
+11-29 19:31:32   donch+hacim 15m          -44.42$  işlem   6  kazanma % 17  maxDD %2.7 [açık LONG]
+11-29 19:31:32   donchian 15m             -56.58$  işlem   7  kazanma % 14  maxDD %2.8 [açık LONG]
+11-29 19:31:32   bollinger 15m            -64.62$  işlem   8  kazanma % 38  maxDD %3.5
